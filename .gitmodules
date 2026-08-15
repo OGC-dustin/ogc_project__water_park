@@ -1,3 +1,4 @@
 [submodule "ogc_deployment__water_park"]
 	path = ogc_deployment__water_park
 	url = https://github.com/OGC-dustin/ogc_deployment__water_park.git
+        branch = microchip_pic18f4620
